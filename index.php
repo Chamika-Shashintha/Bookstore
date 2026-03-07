@@ -70,7 +70,7 @@ $result = mysqli_query($conn,$query);
     
 <div class="container mt-4">
    <h3>
-    Hello, <?php echo htmlspecialchars($displayName); ?>
+    Hello...!, <?php echo htmlspecialchars($displayName); ?>
    </h3><br>
 
     <?php if($_SESSION['role']=='admin'){ ?>
